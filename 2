@@ -1,0 +1,19 @@
+<div style="text-align:center; margin-top:10px;">
+<button id="randomButton" style="padding:10px 20px; font-size:16px; border-radius:8px; background:#404040; color:white; border:none; cursor:pointer;">
+  Obtener recompensa
+</button>
+</div>
+
+<script>
+  // Lista de URLs o secciones del sitio
+  const paginas = [
+    https://sites.google.com/view/siblingspue/recompensa-sister-1?authuser=3,
+    https://sites.google.com/view/siblingspue/recompensa-sister-2?authuser=3,
+    https://sites.google.com/view/siblingspue/recompensa-sister-3?authuser=3,
+  ];
+
+  document.getElementById("randomButton").addEventListener("click", function() {
+    const randomIndex = Math.floor(Math.random() * paginas.length);
+    window.open(paginas[randomIndex], "_self"); // "_blank" si quieres abrir en nueva pestaña
+  });
+</script>
